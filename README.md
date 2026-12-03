@@ -30,7 +30,6 @@
 
 <br />
 
-- https://github.com/ss0832/MultiOptPy
 - https://github.com/ss0832/mopt-rs (Temporarily unavailable)
 - https://ss0832.github.io/molecule_editor/
 - https://github.com/ss0832/mmff-rs
