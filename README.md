@@ -5,7 +5,7 @@
 ### Personal Page
 - https://ss0832-github-io.pages.dev/
 
-### Products
+### Main Products
 
 
 
@@ -31,21 +31,20 @@
 
 ---
 
-- https://ss0832.github.io/molecule_editor/
-- https://github.com/ss0832/mmff-rs
-- https://github.com/ss0832/xndo-rs
-- https://github.com/ss0832/pm3-rs
-- https://github.com/ss0832/pm6-rs
-- https://github.com/ss0832/pm7-rs
-- https://github.com/ss0832/am1-rs
-- https://github.com/ss0832/dftb-rs
-- https://github.com/ss0832/gfn0-rs
-- https://github.com/ss0832/gfn1-rs
-- https://github.com/ss0832/gfn2-rs
-- https://github.com/ss0832/hf-rs
-- https://github.com/ss0832/dft-rs
-- https://github.com/ss0832/nciplot-rs
-- https://github.com/ss0832/CREAM
+### Other Projects
+
+**Electronic structure**: [hf-rs](https://github.com/ss0832/hf-rs) · [dft-rs](https://github.com/ss0832/dft-rs)
+
+**Semiempirical (NDDO)**: [am1-rs](https://github.com/ss0832/am1-rs) · [pm3-rs](https://github.com/ss0832/pm3-rs) · [pm6-rs](https://github.com/ss0832/pm6-rs) · [pm7-rs](https://github.com/ss0832/pm7-rs) · [xndo-rs](https://github.com/ss0832/xndo-rs)
+
+**Tight binding**: [dftb-rs](https://github.com/ss0832/dftb-rs) · [gfn0-rs](https://github.com/ss0832/gfn0-rs) · [gfn1-rs](https://github.com/ss0832/gfn1-rs) · [gfn2-rs](https://github.com/ss0832/gfn2-rs)
+
+**Force field**: [mmff-rs](https://github.com/ss0832/mmff-rs)
+
+**Tools**: [molecule_editor](https://ss0832.github.io/molecule_editor/) · [nciplot-rs](https://github.com/ss0832/nciplot-rs) 
+
+
+[CREAM](https://github.com/ss0832/CREAM)
 
 ### Contact
 
