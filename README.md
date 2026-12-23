@@ -34,6 +34,10 @@
 - https://github.com/ss0832/mopt-rs 
   - https://github.com/ss0832/mopt_rs_example  
   - https://ss0832.github.io/mopt_rs_example/
+- https://github.com/ss0832/gxtb-rs
+
+---
+
 - https://ss0832.github.io/molecule_editor/
 - https://github.com/ss0832/mmff-rs
 - https://github.com/ss0832/xndo-rs
@@ -45,7 +49,6 @@
 - https://github.com/ss0832/gfn0-rs
 - https://github.com/ss0832/gfn1-rs
 - https://github.com/ss0832/gfn2-rs
-- https://github.com/ss0832/gxtb-rs
 - https://github.com/ss0832/hf-rs
 - https://github.com/ss0832/dft-rs
 - https://github.com/ss0832/nciplot-rs
