@@ -57,4 +57,5 @@
 
 ### Notice
 
-These are personal experimental projects. Please do not feature or promote them in the media without permission.
+ These are personal, experimental projects. Please do not feature or promote them in the media without permission.
+ My main projects are [mopt-rs](https://github.com/ss0832/mopt-rs) and [gxtb-rs](https://github.com/ss0832/gxtb-rs). These repositories are implementations written for learning and validation purposes and are updated only occasionally.
