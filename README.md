@@ -14,7 +14,7 @@
 </a>
 
 <a href="https://github.com/ss0832/gxtb-rs">
-  <img src="https://opengraph.githubassets.com/1/ss0832/gxtb-rs" width="400" alt="PASTED Repo Card" />
+  <img src="https://opengraph.githubassets.com/1/ss0832/gxtb-rs" width="400" alt="gxtb-rs Repo Card" />
 </a>
 
 
@@ -53,5 +53,6 @@
 
 ### Notice
 
- These are personal, experimental projects. Please do not feature or promote them in the media without permission.
- My main projects are [mopt-rs](https://github.com/ss0832/mopt-rs) and [gxtb-rs](https://github.com/ss0832/gxtb-rs). These repositories are implementations written for learning and validation purposes and are updated only occasionally.
+All repositories here are personal, experimental projects written for learning and validation purposes. Please verify results independently before relying on them. Please do not feature or promote them in the media without permission.
+
+My main projects are [mopt-rs](https://github.com/ss0832/mopt-rs) and [gxtb-rs](https://github.com/ss0832/gxtb-rs), which I work on most. The others are updated only occasionally.
